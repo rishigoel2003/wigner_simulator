@@ -1,4 +1,4 @@
-# Qutrit Wigner Simulator
+# Wigner Simulator
 
 A Python package for simulating quantum circuits with qutrits (three-level quantum systems) using discrete Wigner function representations. This simulator implements a hidden variable model based on the phase space formulation of quantum mechanics for qudits.
 
@@ -17,7 +17,7 @@ The simulator supports:
 ## Installation
 
 ```bash
-pip install qutrit-wigner-simulator
+pip install wigner_simulator
 ```
 
 ## Requirements
@@ -30,7 +30,7 @@ pip install qutrit-wigner-simulator
 
 ```python
 import numpy as np
-from qutrit_wigner_simulator import (
+from wigner_simulator import (
     single_qutrit_phase_space,
     wigner_from_state,
     sample_hidden_variables_batch,
@@ -239,7 +239,7 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 If you use this simulator in your research, please cite:
 
 ```bibtex
-@software{qutrit_wigner_simulator,
+@software{wigner_simulator,
   title={Qutrit Wigner Simulator},
   author={Rishi_Goel},
   year={2025},

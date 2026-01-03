@@ -3,7 +3,7 @@ from pathlib import Path
 
 setup(
     name='wigner_simulator',
-    version='0.2.0',
+    version='0.3.1',
     packages=find_packages(),
     install_requires=[
         'numpy',
